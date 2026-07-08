@@ -48,10 +48,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:E100FF,100:7F00FF&height=4"/>
 
-<h3 align="center">🏆 Trophies</h3>
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=shivsagar17&theme=algolia&no-frame=true&column=7&margin-w=8&margin-h=8" alt="shivsagar17" />
-</p>
+
 
 <h3 align="center">📊 GitHub Stats</h3>
 <p align="center">
